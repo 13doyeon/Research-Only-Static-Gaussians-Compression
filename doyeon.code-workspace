@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../../data/doyeon"
+		}
+	],
+	"settings": {
+		"workbench.activityBar.orientation": "vertical"
+	}
+}
